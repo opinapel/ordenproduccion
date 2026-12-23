@@ -1,5 +1,5 @@
 // Guarda solo la portada (la app siempre se pide fresca a Apps Script)
-const VERSION = 'op-v1';
+const VERSION = 'op-v2';
 const ARCHIVOS = ['./', './index.html', './manifest.webmanifest', './icono-192.png', './icono-512.png', './icono-apple.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(ARCHIVOS); }));
